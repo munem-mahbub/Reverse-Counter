@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Counters with map()</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+            gap: 20px;
+            font-family: sans-serif;
+        }
+
+        .counter-box {
+            width: 300px;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2em;
+            font-weight: bold;
+            color: white;
+            border-radius: 12px;
+        }
+
+        .box1 {
+            background: #0e81b2;
+        }
+
+        .box2 {
+            background: #d76427;
+        }
+
+        .box3 {
+            background: #55d139;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="counter-box box1" data-number="5"></div>
+    <div class="counter-box box2" data-number="10"></div>
+    <div class="counter-box box3" data-number="15"></div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
